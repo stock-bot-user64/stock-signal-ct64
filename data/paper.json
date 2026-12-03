@@ -47,6 +47,42 @@
    "entry_decision": "BUY",
    "shares": 100,
    "intraday": false
+  },
+  {
+   "rule": "sb25",
+   "code": "3556.T",
+   "name": "リネットジャパン",
+   "entry_date": "2026-12-03",
+   "entry_at": "2026-12-03 10:40",
+   "entry_price": 885.0,
+   "entry_score": 4.5,
+   "entry_decision": "STRONG BUY",
+   "shares": 100,
+   "intraday": true
+  },
+  {
+   "rule": "sb25",
+   "code": "8136.T",
+   "name": "サンリオ",
+   "entry_date": "2026-12-03",
+   "entry_at": "2026-12-03 10:40",
+   "entry_price": 1040.5,
+   "entry_score": 4.0,
+   "entry_decision": "STRONG BUY",
+   "shares": 100,
+   "intraday": true
+  },
+  {
+   "rule": "b5",
+   "code": "8136.T",
+   "name": "サンリオ",
+   "entry_date": "2026-12-03",
+   "entry_at": "2026-12-03 10:40",
+   "entry_price": 1040.5,
+   "entry_score": 4.0,
+   "entry_decision": "STRONG BUY",
+   "shares": 100,
+   "intraday": true
   }
  ],
  "closed": [
@@ -481,5 +517,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-03 06:39"
+ "updated_at": "2026-12-03 10:40"
 }
