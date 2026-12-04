@@ -71,6 +71,18 @@
    "entry_decision": "STRONG BUY",
    "shares": 100,
    "intraday": true
+  },
+  {
+   "rule": "b5",
+   "code": "7832.T",
+   "name": "バンダイナムコ",
+   "entry_date": "2026-12-04",
+   "entry_at": "2026-12-04 15:04",
+   "entry_price": 7175.0,
+   "entry_score": 2.0,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true
   }
  ],
  "closed": [
@@ -523,5 +535,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-04 12:55"
+ "updated_at": "2026-12-04 15:04"
 }
