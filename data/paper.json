@@ -37,18 +37,6 @@
    "intraday": true
   },
   {
-   "rule": "b5",
-   "code": "3556.T",
-   "name": "リネットジャパン",
-   "entry_date": "2026-11-27",
-   "entry_at": "2026-11-27 17:37",
-   "entry_price": 856.0,
-   "entry_score": 2.5,
-   "entry_decision": "BUY",
-   "shares": 100,
-   "intraday": false
-  },
-  {
    "rule": "sb25",
    "code": "3556.T",
    "name": "リネットジャパン",
@@ -499,6 +487,24 @@
    "exit_decision": "HOLD",
    "pnl": 35700,
    "ret": 0.2084
+  },
+  {
+   "rule": "b5",
+   "code": "3556.T",
+   "name": "リネットジャパン",
+   "entry_date": "2026-11-27",
+   "entry_at": "2026-11-27 17:37",
+   "entry_price": 856.0,
+   "entry_score": 2.5,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": false,
+   "exit_date": "2026-12-04",
+   "exit_at": "2026-12-04 10:07",
+   "exit_price": 894.0,
+   "exit_decision": "BUY",
+   "pnl": 3800,
+   "ret": 0.0444
   }
  ],
  "rules": [
@@ -517,5 +523,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-03 14:15"
+ "updated_at": "2026-12-04 10:07"
 }
