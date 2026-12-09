@@ -83,6 +83,18 @@
    "entry_decision": "BUY",
    "shares": 100,
    "intraday": true
+  },
+  {
+   "rule": "b5",
+   "code": "8801.T",
+   "name": "三井不動産",
+   "entry_date": "2026-12-09",
+   "entry_at": "2026-12-09 20:27",
+   "entry_price": 1532.5,
+   "entry_score": 2.0,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": false
   }
  ],
  "closed": [
@@ -535,5 +547,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-09 01:52"
+ "updated_at": "2026-12-09 20:27"
 }
