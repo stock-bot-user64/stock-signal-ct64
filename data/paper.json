@@ -62,18 +62,6 @@
   },
   {
    "rule": "b5",
-   "code": "8136.T",
-   "name": "サンリオ",
-   "entry_date": "2026-12-03",
-   "entry_at": "2026-12-03 10:40",
-   "entry_price": 1040.5,
-   "entry_score": 4.0,
-   "entry_decision": "STRONG BUY",
-   "shares": 100,
-   "intraday": true
-  },
-  {
-   "rule": "b5",
    "code": "7832.T",
    "name": "バンダイナムコ",
    "entry_date": "2026-12-04",
@@ -529,6 +517,24 @@
    "exit_decision": "BUY",
    "pnl": 3800,
    "ret": 0.0444
+  },
+  {
+   "rule": "b5",
+   "code": "8136.T",
+   "name": "サンリオ",
+   "entry_date": "2026-12-03",
+   "entry_at": "2026-12-03 10:40",
+   "entry_price": 1040.5,
+   "entry_score": 4.0,
+   "entry_decision": "STRONG BUY",
+   "shares": 100,
+   "intraday": true,
+   "exit_date": "2026-12-10",
+   "exit_at": "2026-12-10 23:29",
+   "exit_price": 1033.5,
+   "exit_decision": "HOLD",
+   "pnl": -700,
+   "ret": -0.0067
   }
  ],
  "rules": [
@@ -547,5 +553,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-10 04:06"
+ "updated_at": "2026-12-10 23:29"
 }
