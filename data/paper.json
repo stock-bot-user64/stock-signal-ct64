@@ -62,18 +62,6 @@
   },
   {
    "rule": "b5",
-   "code": "7832.T",
-   "name": "バンダイナムコ",
-   "entry_date": "2026-12-04",
-   "entry_at": "2026-12-04 15:04",
-   "entry_price": 7175.0,
-   "entry_score": 2.0,
-   "entry_decision": "BUY",
-   "shares": 100,
-   "intraday": true
-  },
-  {
-   "rule": "b5",
    "code": "8801.T",
    "name": "三井不動産",
    "entry_date": "2026-12-09",
@@ -535,6 +523,24 @@
    "exit_decision": "HOLD",
    "pnl": -700,
    "ret": -0.0067
+  },
+  {
+   "rule": "b5",
+   "code": "7832.T",
+   "name": "バンダイナムコ",
+   "entry_date": "2026-12-04",
+   "entry_at": "2026-12-04 15:04",
+   "entry_price": 7175.0,
+   "entry_score": 2.0,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true,
+   "exit_date": "2026-12-14",
+   "exit_at": "2026-12-14 23:10",
+   "exit_price": 7197.0,
+   "exit_decision": "BUY",
+   "pnl": 2200,
+   "ret": 0.0031
   }
  ],
  "rules": [
@@ -553,5 +559,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-12 07:06"
+ "updated_at": "2026-12-14 23:10"
 }
