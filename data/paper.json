@@ -59,18 +59,6 @@
    "entry_decision": "STRONG BUY",
    "shares": 100,
    "intraday": true
-  },
-  {
-   "rule": "b5",
-   "code": "8801.T",
-   "name": "三井不動産",
-   "entry_date": "2026-12-09",
-   "entry_at": "2026-12-09 20:27",
-   "entry_price": 1532.5,
-   "entry_score": 2.0,
-   "entry_decision": "BUY",
-   "shares": 100,
-   "intraday": false
   }
  ],
  "closed": [
@@ -541,6 +529,24 @@
    "exit_decision": "BUY",
    "pnl": 2200,
    "ret": 0.0031
+  },
+  {
+   "rule": "b5",
+   "code": "8801.T",
+   "name": "三井不動産",
+   "entry_date": "2026-12-09",
+   "entry_at": "2026-12-09 20:27",
+   "entry_price": 1532.5,
+   "entry_score": 2.0,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": false,
+   "exit_date": "2026-12-16",
+   "exit_at": "2026-12-16 10:21",
+   "exit_price": 1553.0,
+   "exit_decision": "HOLD",
+   "pnl": 2050,
+   "ret": 0.0134
   }
  ],
  "rules": [
@@ -559,5 +565,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-16 07:41"
+ "updated_at": "2026-12-16 10:21"
 }
