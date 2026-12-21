@@ -59,6 +59,54 @@
    "entry_decision": "BUY",
    "shares": 100,
    "intraday": true
+  },
+  {
+   "rule": "b5",
+   "code": "8801.T",
+   "name": "三井不動産",
+   "entry_date": "2026-12-21",
+   "entry_at": "2026-12-21 14:43",
+   "entry_price": 1559.5,
+   "entry_score": 2.5,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true
+  },
+  {
+   "rule": "b5",
+   "code": "6758.T",
+   "name": "6758",
+   "entry_date": "2026-12-21",
+   "entry_at": "2026-12-21 14:43",
+   "entry_price": 4178.0,
+   "entry_score": 2.5,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true
+  },
+  {
+   "rule": "b5",
+   "code": "9766.T",
+   "name": "コナミG",
+   "entry_date": "2026-12-21",
+   "entry_at": "2026-12-21 14:43",
+   "entry_price": 31910.0,
+   "entry_score": 2.5,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true
+  },
+  {
+   "rule": "b5",
+   "code": "7832.T",
+   "name": "バンダイナムコ",
+   "entry_date": "2026-12-21",
+   "entry_at": "2026-12-21 14:43",
+   "entry_price": 7207.0,
+   "entry_score": 2.5,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true
   }
  ],
  "closed": [
@@ -583,5 +631,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-18 20:27"
+ "updated_at": "2026-12-21 14:43"
 }
