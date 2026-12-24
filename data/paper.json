@@ -107,6 +107,18 @@
    "entry_decision": "BUY",
    "shares": 100,
    "intraday": true
+  },
+  {
+   "rule": "b5",
+   "code": "6996.T",
+   "name": "ニチコン",
+   "entry_date": "2026-12-24",
+   "entry_at": "2026-12-24 15:08",
+   "entry_price": 2247.0,
+   "entry_score": 2.0,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true
   }
  ],
  "closed": [
@@ -667,5 +679,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-23 21:28"
+ "updated_at": "2026-12-24 15:08"
 }
