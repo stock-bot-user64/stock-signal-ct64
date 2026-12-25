@@ -26,18 +26,6 @@
   },
   {
    "rule": "b5",
-   "code": "7203.T",
-   "name": "トヨタ自動車",
-   "entry_date": "2026-12-18",
-   "entry_at": "2026-12-18 14:25",
-   "entry_price": 3306.0,
-   "entry_score": 3.0,
-   "entry_decision": "BUY",
-   "shares": 100,
-   "intraday": true
-  },
-  {
-   "rule": "b5",
    "code": "8801.T",
    "name": "三井不動産",
    "entry_date": "2026-12-21",
@@ -661,6 +649,24 @@
    "exit_decision": "HOLD",
    "pnl": 11500,
    "ret": 0.0162
+  },
+  {
+   "rule": "b5",
+   "code": "7203.T",
+   "name": "トヨタ自動車",
+   "entry_date": "2026-12-18",
+   "entry_at": "2026-12-18 14:25",
+   "entry_price": 3306.0,
+   "entry_score": 3.0,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true,
+   "exit_date": "2026-12-25",
+   "exit_at": "2026-12-25 15:03",
+   "exit_price": 3550.0,
+   "exit_decision": "HOLD",
+   "pnl": 24400,
+   "ret": 0.0738
   }
  ],
  "rules": [
@@ -679,5 +685,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-24 21:36"
+ "updated_at": "2026-12-25 15:03"
 }
