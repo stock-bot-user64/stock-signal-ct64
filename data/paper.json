@@ -59,6 +59,18 @@
    "entry_decision": "BUY",
    "shares": 100,
    "intraday": false
+  },
+  {
+   "rule": "b5",
+   "code": "7203.T",
+   "name": "トヨタ自動車",
+   "entry_date": "2026-12-28",
+   "entry_at": "2026-12-28 19:53",
+   "entry_price": 3551.0,
+   "entry_score": 2.0,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": false
   }
  ],
  "closed": [
@@ -727,5 +739,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-28 15:39"
+ "updated_at": "2026-12-28 19:53"
 }
