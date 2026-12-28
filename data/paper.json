@@ -26,66 +26,6 @@
   },
   {
    "rule": "b5",
-   "code": "8801.T",
-   "name": "三井不動産",
-   "entry_date": "2026-12-21",
-   "entry_at": "2026-12-21 14:43",
-   "entry_price": 1559.5,
-   "entry_score": 2.5,
-   "entry_decision": "BUY",
-   "shares": 100,
-   "intraday": true
-  },
-  {
-   "rule": "b5",
-   "code": "6758.T",
-   "name": "6758",
-   "entry_date": "2026-12-21",
-   "entry_at": "2026-12-21 14:43",
-   "entry_price": 4178.0,
-   "entry_score": 2.5,
-   "entry_decision": "BUY",
-   "shares": 100,
-   "intraday": true
-  },
-  {
-   "rule": "b5",
-   "code": "9766.T",
-   "name": "コナミG",
-   "entry_date": "2026-12-21",
-   "entry_at": "2026-12-21 14:43",
-   "entry_price": 31910.0,
-   "entry_score": 2.5,
-   "entry_decision": "BUY",
-   "shares": 100,
-   "intraday": true
-  },
-  {
-   "rule": "b5",
-   "code": "7832.T",
-   "name": "バンダイナムコ",
-   "entry_date": "2026-12-21",
-   "entry_at": "2026-12-21 14:43",
-   "entry_price": 7207.0,
-   "entry_score": 2.5,
-   "entry_decision": "BUY",
-   "shares": 100,
-   "intraday": true
-  },
-  {
-   "rule": "b5",
-   "code": "3556.T",
-   "name": "リネットジャパン",
-   "entry_date": "2026-12-21",
-   "entry_at": "2026-12-21 19:07",
-   "entry_price": 837.0,
-   "entry_score": 2.0,
-   "entry_decision": "BUY",
-   "shares": 100,
-   "intraday": false
-  },
-  {
-   "rule": "b5",
    "code": "8267.T",
    "name": "イオン",
    "entry_date": "2026-12-23",
@@ -107,6 +47,18 @@
    "entry_decision": "BUY",
    "shares": 100,
    "intraday": true
+  },
+  {
+   "rule": "b5",
+   "code": "9509.T",
+   "name": "北海道電力",
+   "entry_date": "2026-12-28",
+   "entry_at": "2026-12-28 15:39",
+   "entry_price": 1167.5,
+   "entry_score": 2.0,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": false
   }
  ],
  "closed": [
@@ -667,6 +619,96 @@
    "exit_decision": "HOLD",
    "pnl": 24400,
    "ret": 0.0738
+  },
+  {
+   "rule": "b5",
+   "code": "8801.T",
+   "name": "三井不動産",
+   "entry_date": "2026-12-21",
+   "entry_at": "2026-12-21 14:43",
+   "entry_price": 1559.5,
+   "entry_score": 2.5,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true,
+   "exit_date": "2026-12-28",
+   "exit_at": "2026-12-28 15:39",
+   "exit_price": 1629.0,
+   "exit_decision": "HOLD",
+   "pnl": 6950,
+   "ret": 0.0446
+  },
+  {
+   "rule": "b5",
+   "code": "6758.T",
+   "name": "6758",
+   "entry_date": "2026-12-21",
+   "entry_at": "2026-12-21 14:43",
+   "entry_price": 4178.0,
+   "entry_score": 2.5,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true,
+   "exit_date": "2026-12-28",
+   "exit_at": "2026-12-28 15:39",
+   "exit_price": 4234.0,
+   "exit_decision": "HOLD",
+   "pnl": 5600,
+   "ret": 0.0134
+  },
+  {
+   "rule": "b5",
+   "code": "9766.T",
+   "name": "コナミG",
+   "entry_date": "2026-12-21",
+   "entry_at": "2026-12-21 14:43",
+   "entry_price": 31910.0,
+   "entry_score": 2.5,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true,
+   "exit_date": "2026-12-28",
+   "exit_at": "2026-12-28 15:39",
+   "exit_price": 31790.0,
+   "exit_decision": "HOLD",
+   "pnl": -12000,
+   "ret": -0.0038
+  },
+  {
+   "rule": "b5",
+   "code": "7832.T",
+   "name": "バンダイナムコ",
+   "entry_date": "2026-12-21",
+   "entry_at": "2026-12-21 14:43",
+   "entry_price": 7207.0,
+   "entry_score": 2.5,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true,
+   "exit_date": "2026-12-28",
+   "exit_at": "2026-12-28 15:39",
+   "exit_price": 7088.0,
+   "exit_decision": "HOLD",
+   "pnl": -11900,
+   "ret": -0.0165
+  },
+  {
+   "rule": "b5",
+   "code": "3556.T",
+   "name": "リネットジャパン",
+   "entry_date": "2026-12-21",
+   "entry_at": "2026-12-21 19:07",
+   "entry_price": 837.0,
+   "entry_score": 2.0,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": false,
+   "exit_date": "2026-12-28",
+   "exit_at": "2026-12-28 15:39",
+   "exit_price": 927.0,
+   "exit_decision": "HOLD",
+   "pnl": 9000,
+   "ret": 0.1075
   }
  ],
  "rules": [
@@ -685,5 +727,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-25 21:22"
+ "updated_at": "2026-12-28 15:39"
 }
