@@ -26,18 +26,6 @@
   },
   {
    "rule": "b5",
-   "code": "8267.T",
-   "name": "イオン",
-   "entry_date": "2026-12-23",
-   "entry_at": "2026-12-23 15:03",
-   "entry_price": 1145.5,
-   "entry_score": 2.5,
-   "entry_decision": "BUY",
-   "shares": 100,
-   "intraday": true
-  },
-  {
-   "rule": "b5",
    "code": "6996.T",
    "name": "ニチコン",
    "entry_date": "2026-12-24",
@@ -721,6 +709,24 @@
    "exit_decision": "HOLD",
    "pnl": 9000,
    "ret": 0.1075
+  },
+  {
+   "rule": "b5",
+   "code": "8267.T",
+   "name": "イオン",
+   "entry_date": "2026-12-23",
+   "entry_at": "2026-12-23 15:03",
+   "entry_price": 1145.5,
+   "entry_score": 2.5,
+   "entry_decision": "BUY",
+   "shares": 100,
+   "intraday": true,
+   "exit_date": "2026-12-30",
+   "exit_at": "2026-12-30 15:32",
+   "exit_price": 1182.0,
+   "exit_decision": "HOLD",
+   "pnl": 3650,
+   "ret": 0.0319
   }
  ],
  "rules": [
@@ -739,5 +745,5 @@
    "shares": 100
   }
  ],
- "updated_at": "2026-12-29 22:41"
+ "updated_at": "2026-12-30 15:32"
 }
